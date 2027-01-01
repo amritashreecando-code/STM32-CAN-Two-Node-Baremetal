@@ -16,7 +16,7 @@ Everything is written at **register level in Embedded C** — no HAL, no CMSIS d
 | ST-Link V2 programmer | 1 |
 
 **Connections (each node):**
-- MCU **CAN_TX → transceiver TX**, MCU **CAN_RX → transceiver RX** (CAN1 pins: PA12 = CAN_TX, PA11 = CAN_RX)
+- MCU **CAN_TX → transceiver TX**, MCU **CAN_RX → transceiver RX** (CAN1 pins remapped: PB9 = CAN_TX, PB8 = CAN_RX via AFIO_MAPR CAN_REMAP = 10)
 - Transceiver **CANH ↔ CANH** and **CANL ↔ CANL** between the two nodes
 - Transceivers powered from 3.3 V, common ground
 - USART TX → USB-UART adapter → PC (Docklight serial monitor)
